@@ -1,0 +1,2 @@
+Normal Service|250|Engine oil change, oil filter replacement, tyre pressure check, and basic inspection
+Major Service|500|Full vehicle inspection, engine oil change, filters, brake check, coolant check, and complete safety check

@@ -1,0 +1,3 @@
+P001,A003,400,Online Transfer,Paid,2026-05-27 20:45
+P002,A005,500,Online Transfer,Paid,2026-05-29 05:03
+P003,A002,250,Cash,Paid,2026-05-29 19:52

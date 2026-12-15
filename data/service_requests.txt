@@ -1,0 +1,14 @@
+R001,bhone,Normal Service,28/5/2026,1pm,MWE12323,Monthly engine oil changing,Rejected
+R002,bhone,Major Service,30/5/2026,11am,HH24324,Tired replacement,Appointment Created
+R003,ChongWei,Normal Service,2026-06-01,10:00 AM,VBB 4321,Engine makes a clicking noise when accelerating.,Appointment Created
+R004,syahmi,Major Service,09/06/2026,15:00,BND 9900,Left headlight bulb is completely burned out and needs replacement.,Appointment Created
+R005,adam,Normal Service,02/06/2026,10:00 AM,WND 8899,Air conditioning is blowing warm air instead of cold.,Appointment Created
+R006,adam,Major Service,adawiyah,10:30 AM,AKM 3344,Steering wheel vibrates heavily at speeds above 80 km/h,Accepted
+R007,szejoe,Normal Service,2026-06-10,12:00 PM,MDM 7711,Battery keeps dying overnight; requires alternator test.,Accepted
+R008,neal,Normal Service,2026-07-21,10:00,VPN 247,The water tank is leaking  the fule tank cannot close propoerly. The break is not working and need to engine oil,Appointment Created
+R009,ChongWei,Major Service,2026-07-21,11:00,VBB 4321,The car break does not work  the fuel tank is leaking  the engine sound is not correct and the heat is showing up everytime,Rejected
+R010,ChongWei,Normal Service,2026-08-21,2:00,VBB 4321,Need to chage engine oil,Accepted
+R011,nurul,Normal Service,2026-06-05,10:00,VEE 9878,No major issues. Just standard 10 000 km periodic maintenance service. Please also check the windshield washer fluid.,Appointment Created
+R012,WeiLee,Major Service,05/06/2026,09:30,BQT 4721,The engine feels slightly sluggish when accelerating  and there is a faint shuddering feeling in the steering wheel when braking at highway speeds. Please check the brake rotors and wheel balancing during the safety inspection.,Accepted
+R013,michael,Normal Service,03/06/2026,11:00,11:00,Mileage is reaching 60 000 km  so this is just a routine oil change. However  please check the air conditioning filter as the airflow feels a bit weak lately. No other issues.,Accepted
+R014,nurul,Normal Service,12/06/2026,04:00 PM,AKM 9932,Routine scheduled maintenance. Please check the condition of the windshield wiper blades as they are leaving streaks on the glass during heavy rain  and let me know if they need to be replaced.,Appointment Created

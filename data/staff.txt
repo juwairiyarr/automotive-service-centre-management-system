@@ -1,0 +1,9 @@
+S001,Pwint Yati Oo,2303,Manager,pwint21@gmail.com,0136574580,3000
+S002,Amirul,1234,Technician,amirul@techmail.com,0187752889,2800
+S003,Siti Nurhaliza,1234,Technician,siti.nur@techmail.com,0119876543,3350
+S004,Wong May-Chee,1234,Counter Staff,maychee.wong@countermail.com,0167788990,3100
+S005,Farah Hanis,1234,Counter Staff,farah.hanis@countermail.com,0112345678,3500
+S006,Kevin Tan Hock,1234,Counter Staff,kevin.tan@countermail.com,0198877665,2500
+S007,Michelle Lim,1234,Technician,michelle.lim@techmail.com,0182233445,2950
+S008,Haris Hakimi,1234,Technician,haris.hakimi@techmail.com,0139988776,2400
+S009,Arif Rahman,1234,Technician,arif.rahman@techmail.com,0145566778,3200

@@ -1,0 +1,11 @@
+C001,Adam Harith,adam,5678,adam.harith@gmail.com,0123456789
+C002,Nurul Izzah Mansor,nurul,5678,izzah.mansor@yahoo.com,0119876543
+C003,Lee Min Wei,WeiLee,5678,mw.lee@outlook.com,0164455667
+C004,Michael D'Cruz,michael,5678,m.dcruz@hotmail.com,0173322110
+C005,Muhammad Syahmi bin Zulkafli,syahmi,5678,syahmi.zul@gmail.com,0198877665
+C006,Adawiyah Muhammad Izumi,adawiyah,5678,adawiyah.m@gmail.com,0125566778
+C007,Wong May Chee,maychee,5678,maychee.w@yahoo.com,0168899001
+C008,Guik Sze Joe,szejoe,5678,szejoe.g@outlook.com,0174455663
+C009,Divya Rajakrishnan,divya,5678,divya.r@hotmail.com,0132233445
+C010,Lee Chong Wei,ChongWei,5678,wj.chong@gmail.com,0149988776
+C011,Neal Karki,neal,1234,neal@gmail.com,0223932443
