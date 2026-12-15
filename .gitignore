@@ -1,7 +1,16 @@
+# NetBeans
+/nbproject/private/
+
+# Java compiled files
+*.class
+
+# Build output
 /build/
 /dist/
-/nbproject/private/
-/*.class
+
+# Logs
 *.log
+
+# Operating system files
 .DS_Store
 Thumbs.db
